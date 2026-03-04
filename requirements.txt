@@ -1,0 +1,6 @@
+flask
+flask-cors
+PyJWT
+pymongo
+dnspython
+python-dotenv
